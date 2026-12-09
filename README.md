@@ -1,0 +1,1 @@
+# adfender-windows-ad-filter
